@@ -133,3 +133,40 @@ p{
         transform:  translateY(0);
     }
 }
+
+/* Mobile-first styles are already applied by default */
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+    .add-task form {
+        display: flex;
+        gap: var(--space-sm);
+    }
+
+    .add-task input {
+        flex: 1;
+        font-size: var(--font-md);
+    }
+
+    .task-list {
+        padding: var(--space-md);
+    }
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+    .add-task {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .add-task form {
+        display: flex;
+        gap: var(--space-md);
+    }
+
+    .add-task input {
+        flex: 1;
+        font-size: var(--font-lg);
+    }
+}
