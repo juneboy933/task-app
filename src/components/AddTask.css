@@ -1,0 +1,135 @@
+.add-task {
+    max-width: 500px;
+    margin: var(--space-md) auto;
+    padding: var(--space-md) var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    /* border: 1px solid black; */
+}
+
+.add-task form {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.add-task form input {
+    padding: 4px 8px;
+    font-size: var(--font-md);
+    border: 1px solid var(--primary-400);
+    border-radius: 5px;
+    outline: none;
+    background-color: var(--primary-100);
+    color: var(--primary-500);
+}
+
+.add-task form button {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    box-shadow: var(--box-shadow-100);
+    background-color: var(--primary-500);
+    color: var(--primary-100);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.add-task form button:hover{
+    background-color: var(--primary-700);
+    transform: scale(1.05);
+}
+
+p{
+    color: var(--primary-600);
+}
+
+.tasks {
+    /* border: 1px solid black; */
+    width: 100%;
+    padding: var(--space-sm) var(--font-md);
+}
+
+.tasks ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    align-items: flex-start;
+}
+
+.tasks ul li{
+    border: 1px solid var(--primary-400);
+    border-radius: 5px;
+    background-color: var(--primary-200);
+    color: var(--primary-900);
+    width: 100%;
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: var(--font-lg);
+    justify-content: space-between;
+    box-shadow: var(--box-shadow-300);
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    animation: slideIn 0.35s ease forwards;
+}
+
+.tasks ul li:hover{
+    /* transform: scale(1.05); */
+    transform: translateY(-2px) scale(1.05);
+    background-color: var(--primary-400);
+}
+
+.tasks ul li .cta-btn .complete-btn {
+    margin-right: var(--space-sm);
+    padding: 4px 8px;
+    font-size: var(--font-md);
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--primary-300);
+    color: var(--primary-900);
+    cursor: pointer;
+}
+
+.item.complete {
+    text-decoration: line-through;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.tasks ul li .cta-btn .complete-btn:hover{
+    background-color: var(--primary-200);
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
+}
+
+.tasks ul li .cta-btn .delete-btn {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    background-color: var(--danger-600);
+    color: var(--danger-100);
+    cursor: pointer;
+}
+
+.tasks ul li .cta-btn .delete-btn:hover {
+    background-color: var(--danger-700);
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform:  translateY(0);
+    }
+}
